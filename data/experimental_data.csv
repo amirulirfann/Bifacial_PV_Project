@@ -1,0 +1,4 @@
+Record ID,Measurement Date,Ground Surface,Solar Irradiance,Ambient Temperature,PV Temperature,Weather,Voc,Vmp,Isc,Imp,Output Power
+PV-20261221-153241,2026-12-21,Tar / Asphalt,763.3,35.8,46.4,Sunny,46.2,44.2,12.1,12.1,534.82
+PV-20261221-153355,2026-12-21,Grass,1076.1,31.8,49.1,Sunny,45.9,42.4,19.1,19.1,809.84
+PV-20261221-153453,2026-12-21,Silver Tarpaulin,226.9,29.3,45.1,Sunny,43.7,39.2,4.2,4.2,164.64000000000001
